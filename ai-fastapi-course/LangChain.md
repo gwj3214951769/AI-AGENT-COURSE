@@ -1,0 +1,7 @@
+uv add langchain langchain-core langchain-openai  或  
+pip install -U langchain langchain-core langchain-openai
+
+uv add "langchain>=1.3,<1.4" "langchain-core>=1.5,<1.6" "langchain-openai>=1.5<1.6" "langgraph>=1.2,<1.3"
+
+uv add "langchain-text-splitters" "langchain-chroma" "chromadb"
+uv pip install requests -i https://pypi.tuna.tsinghua.edu.cn/simple

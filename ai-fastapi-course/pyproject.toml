@@ -1,0 +1,32 @@
+[project]
+name = "ai-fastapi-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "管文俊", email = "12709698+guan-wenjun@user.noreply.gitee.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.20.1",
+    "asyncpg>=0.32.0",
+    "fastapi>=0.162.0",
+    "greenlet>=3.5.6",
+    "httpx>=0.28.1",
+    "langchain>=1.3,<1.4",
+    "langchain-core>=1.5,<1.6",
+    "langchain-openai>=1.5,<1.6",
+    "langgraph>=1.2,<1.3",
+    "pydantic-settings>=2.16.2",
+    "redis>=8.1.0",
+    "requests>=2.34.2",
+    "sqlalchemy>=2.1.8",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+ai-fastapi-course = "ai_fastapi_course:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
