@@ -3,9 +3,7 @@ name = "ai-fastapi-course"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-authors = [
-    { name = "管文俊", email = "12709698+guan-wenjun@user.noreply.gitee.com" }
-]
+authors = [{ name = "gwj3214951769" }]
 requires-python = ">=3.14"
 dependencies = [
     "alembic>=1.20.1",
