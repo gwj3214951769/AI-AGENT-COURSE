@@ -60,13 +60,20 @@ def main():
             "order_id": None,
             "answer": "",
         },
-        config={
-            "configurable": {
+        # config={
+        #     "configurable": {
+        #         "thread_id": "thread_order_001",
+        #         "user_id": "u_10001",
+        #         "tenant_id": "tenant_001",
+        #     }
+        # },
+        config=RunnableConfig(
+            configurable={
                 "thread_id": "thread_order_001",
                 "user_id": "u_10001",
                 "tenant_id": "tenant_001",
             }
-        },
+        )
     )
 
     print(result)

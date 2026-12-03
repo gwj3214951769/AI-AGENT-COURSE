@@ -5,3 +5,6 @@ uv add "langchain>=1.3,<1.4" "langchain-core>=1.5,<1.6" "langchain-openai>=1.5<1
 
 uv add "langchain-text-splitters" "langchain-chroma" "chromadb"
 uv pip install requests -i https://pypi.tuna.tsinghua.edu.cn/simple
+
+
+uv add "langgraph-checkpoint-postgres" "psycopg[binary,pool]"
