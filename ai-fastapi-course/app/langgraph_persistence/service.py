@@ -29,7 +29,7 @@ class LangGraphPersistenceService:
             }
         }
 
-    async def start_refund_flow(
+    def start_refund_flow(
         self,
         user_question: str,
         tenant_id: str,
@@ -44,12 +44,12 @@ class LangGraphPersistenceService:
 
         config = self.build_config(thread_id)
 
-        return await self.graph.ainvoke(
+        return self.graph.invoke(
             create_initial_state(user_question),
             config=config,
         )
 
-    async def continue_flow(
+    def continue_flow(
         self,
         user_question: str,
         tenant_id: str,
@@ -64,12 +64,12 @@ class LangGraphPersistenceService:
 
         config = self.build_config(thread_id)
 
-        return await self.graph.ainvoke(
+        return self.graph.invoke(
             add_user_message_to_state(user_question),
             config=config,
         )
 
-    async def get_current_state(
+    def get_current_state(
         self,
         tenant_id: str,
         user_id: str,
@@ -83,7 +83,7 @@ class LangGraphPersistenceService:
 
         config = self.build_config(thread_id)
 
-        snapshot = await self.graph.aget_state(config)
+        snapshot = self.graph.get_state(config)
 
         return {
             "thread_id": thread_id,

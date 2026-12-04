@@ -36,7 +36,7 @@ async def persistence_chat(
             "answer": result["final_answer"],
             "intent": result["intent"],
             "order_id": result["order_id"],
-            "order_status": result["order_status"],
+            "order_status": result.get("order_status") or None,
             "need_user_input": result["need_user_input"],
             "waiting_for": result["waiting_for"],
             "logs": result["logs"],

@@ -16,6 +16,7 @@ from app.api.v1.langchain_agents import router as langchain_agents_router
 from app.api.v1.langchain_rag import router as langchain_rag_router
 from app.api.v1.langchain_agent_rag import router as langchain_agent_rag_router
 from app.api.v1.langgraph_persistence import router as langgraph_persistence_router
+from app.api.v1.langgraph_hitl import router as langgraph_hitl_router
 from app.api.v1.langchain_structured_outputs import (
     router as langchain_structured_outputs_router,
 )
@@ -80,4 +81,9 @@ api_router.include_router(
 api_router.include_router(
     langgraph_persistence_router,
     tags=["LangGraph Persistence"],
+)
+
+api_router.include_router(
+    langgraph_hitl_router,
+    tags=["LangGraph HITL"],
 )
