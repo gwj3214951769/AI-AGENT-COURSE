@@ -8,3 +8,7 @@ uv pip install requests -i https://pypi.tuna.tsinghua.edu.cn/simple
 
 
 uv add "langgraph-checkpoint-postgres" "psycopg[binary,pool]"
+
+uv add "langgraph-supervisor"
+
+uv add "langgraph-swarm"
