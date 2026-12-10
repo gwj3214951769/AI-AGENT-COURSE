@@ -1,5 +1,19 @@
 uv init
 uv venv
+
+当你运行 uv init 时，它主要会生成项目的基本文件，例如 pyproject.toml、README.md 等，为项目搭建好骨架。
+虚拟环境 (.venv) 和锁文件 (uv.lock) 被设计为在首次需要时才创建。具体来说，当你第一次执行以下任一“项目命令”时，uv 才会在项目根目录下创建虚拟环境：
+
+uv run：用于运行项目中的命令或脚本。
+
+uv sync：用于同步项目的依赖环境。
+
+uv lock：用于解析并锁定依赖版本。
+
+uv add <package>：用于添加新的依赖包。
+
+这种“按需创建”的机制是 uv 速度快的原因之一，它避免了在仅仅初始化项目时就进行不必要的文件操作。
+
 .venv\Scripts\Activate.ps1
 python --version
 uv --version

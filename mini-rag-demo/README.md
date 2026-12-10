@@ -1,0 +1,1 @@
+下载模型：ollama pull qwen3-embedding:0.6b
