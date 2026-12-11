@@ -20,6 +20,7 @@ from app.api.v1.langgraph_hitl import router as langgraph_hitl_router
 from app.api.v1.langgraph_memory import router as langgraph_memory_router
 from app.api.v1.langgraph_multi_agent import router as langgraph_multi_agent_router
 from app.api.v1.langgraph_ecommerce_agent import router as ecommerce_agent_router
+from app.api.v1.document_parsing import router as document_parsing_router
 from app.api.v1.langchain_structured_outputs import (
     router as langchain_structured_outputs_router,
 )
@@ -104,4 +105,9 @@ api_router.include_router(
 api_router.include_router(
     ecommerce_agent_router,
     tags=["Project 2 - LangGraph Ecommerce Agent"],
+)
+
+api_router.include_router(
+    document_parsing_router,
+    tags=["Document Parsing"],
 )
