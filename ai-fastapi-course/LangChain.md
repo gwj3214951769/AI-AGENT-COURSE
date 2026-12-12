@@ -16,3 +16,5 @@ uv add "langgraph-swarm"
 uv pip install requests -i https://pypi.tuna.tsinghua.edu.cn/simple pymupdf python-docx beautifulsoup4 lxml
 
 uv add python-multipart
+
+uv pip install requests -i https://pypi.tuna.tsinghua.edu.cn/simple langchain-core langchain-community langchain-text-splitters pypdf docx2txt unstructured python-dotenv

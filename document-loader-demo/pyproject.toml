@@ -1,0 +1,20 @@
+[project]
+name = "document-loader-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "管文俊", email = "12709698+guan-wenjun@user.noreply.gitee.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jq>=1.13.0",
+    "langchain-community>=0.4.2",
+]
+
+[project.scripts]
+document-loader-demo = "document_loader_demo:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
