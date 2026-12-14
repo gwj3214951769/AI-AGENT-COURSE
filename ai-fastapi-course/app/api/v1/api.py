@@ -23,6 +23,7 @@ from app.api.v1.langgraph_ecommerce_agent import router as ecommerce_agent_route
 from app.api.v1.document_parsing import router as document_parsing_router
 from app.api.v1.document_chunking import router as document_chunking_router
 from app.api.v1.vector_knowledge import router as vector_knowledge_router
+from app.api.v1.advanced_retrieval import router as advanced_retrieval_router
 from app.api.v1.langchain_structured_outputs import (
     router as langchain_structured_outputs_router,
 )
@@ -122,4 +123,9 @@ api_router.include_router(
 api_router.include_router(
     vector_knowledge_router,
     tags=["Vector Knowledge"],
+)
+
+api_router.include_router(
+    advanced_retrieval_router,
+    tags=["Advanced Retrieval"],
 )

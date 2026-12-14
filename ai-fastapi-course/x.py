@@ -12,3 +12,4 @@ print(bool("\n".join([])))
 print("=====", l[:9])
 l[0]=9
 print(l)
+print(l[:])
