@@ -52,7 +52,7 @@ class AdvancedRetrievalService:
     def clear_index(self) -> None:
         self.vector_service.clear_index()
         self.keyword_engine.clear()
-
+    
     def retrieve(
         self,
         request: AdvancedRetrievalRequest,
