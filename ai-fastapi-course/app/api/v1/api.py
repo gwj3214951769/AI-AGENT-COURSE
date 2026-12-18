@@ -26,6 +26,7 @@ from app.api.v1.vector_knowledge import router as vector_knowledge_router
 from app.api.v1.advanced_retrieval import router as advanced_retrieval_router
 from app.api.v1.rag_evaluation import router as rag_evaluation_router
 from app.api.v1.enterprise_kb import router as enterprise_kb_router
+from app.api.v1.deepagents_core import router as deepagents_core_router
 from app.api.v1.langchain_structured_outputs import (
     router as langchain_structured_outputs_router,
 )
@@ -140,4 +141,9 @@ api_router.include_router(
 api_router.include_router(
     enterprise_kb_router,
     tags=["Enterprise Knowledge Base"],
+)
+
+api_router.include_router(
+    deepagents_core_router,
+    tags=["DeepAgents Core"],
 )
