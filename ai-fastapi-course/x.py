@@ -15,3 +15,7 @@ print(l)
 print(l[:])
 m = l * 5 
 print(m) 
+d = {"a":1, "b":2, "c":3}
+
+t = {**d}
+print(t, type(t))
