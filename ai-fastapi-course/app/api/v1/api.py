@@ -29,6 +29,7 @@ from app.api.v1.enterprise_kb import router as enterprise_kb_router
 from app.api.v1.deepagents_core import router as deepagents_core_router
 from app.api.v1.deepagents_planning import router as deepagents_planning_router
 from app.api.v1.deepagents_subagent import router as deepagents_subagent_router
+from app.api.v1.deepagents_context import router as deepagents_context_router
 from app.api.v1.langchain_structured_outputs import (
     router as langchain_structured_outputs_router,
 )
@@ -158,4 +159,9 @@ api_router.include_router(
 api_router.include_router(
     deepagents_subagent_router,
     tags=["DeepAgents Sub-Agent"],
+)
+
+api_router.include_router(
+    deepagents_context_router,
+    tags=["DeepAgents Context"],
 )
