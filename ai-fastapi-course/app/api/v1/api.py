@@ -30,6 +30,7 @@ from app.api.v1.deepagents_core import router as deepagents_core_router
 from app.api.v1.deepagents_planning import router as deepagents_planning_router
 from app.api.v1.deepagents_subagent import router as deepagents_subagent_router
 from app.api.v1.deepagents_context import router as deepagents_context_router
+from app.api.v1.deep_research_agent import router as deep_research_agent_router
 from app.api.v1.langchain_structured_outputs import (
     router as langchain_structured_outputs_router,
 )
@@ -164,4 +165,9 @@ api_router.include_router(
 api_router.include_router(
     deepagents_context_router,
     tags=["DeepAgents Context"],
+)
+
+api_router.include_router(
+    deep_research_agent_router,
+    tags=["Deep Research Agent"],
 )
