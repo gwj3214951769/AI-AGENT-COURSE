@@ -18,3 +18,9 @@ uv pip install requests -i https://pypi.tuna.tsinghua.edu.cn/simple pymupdf pyth
 uv add python-multipart
 
 uv pip install requests -i https://pypi.tuna.tsinghua.edu.cn/simple langchain-core langchain-community langchain-text-splitters pypdf docx2txt unstructured python-dotenv
+
+uv add "mcp[cli]"
+
+uv run mcp dev app/mcp_server_dev/simple_server.py
+
+uv run mcp dev app/mcp_server_dev/enterprise_server.py --with-editable .
