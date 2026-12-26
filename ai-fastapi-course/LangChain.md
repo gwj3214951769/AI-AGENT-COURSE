@@ -24,3 +24,5 @@ uv add "mcp[cli]"
 uv run mcp dev app/mcp_server_dev/simple_server.py
 
 uv run mcp dev app/mcp_server_dev/enterprise_server.py --with-editable .
+
+$env:PYTHONPATH="."; uv run mcp dev app/mcp_server_dev/enterprise_server.py
