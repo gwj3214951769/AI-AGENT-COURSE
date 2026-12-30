@@ -37,6 +37,7 @@ from app.api.v1.agent_mcp import router as agent_mcp_router
 from app.api.v1.enterprise_mcp_agent import router as enterprise_mcp_agent_router
 from app.api.v1.multi_agent_intro import router as multi_agent_intro_router
 from app.api.v1.supervisor_agent import router as supervisor_agent_router
+from app.api.v1.multi_agent_patterns import router as multi_agent_patterns_router
 from app.api.v1.langchain_structured_outputs import (
     router as langchain_structured_outputs_router,
 )
@@ -206,4 +207,9 @@ api_router.include_router(
 api_router.include_router(
     supervisor_agent_router,
     tags=["Supervisor Agent"],
+)
+
+api_router.include_router(
+    multi_agent_patterns_router,
+    tags=["Multi-Agent Patterns"],
 )
